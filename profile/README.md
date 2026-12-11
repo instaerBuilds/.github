@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.webp" width="100%" alt="instaerBuilds — Independent software studio" />
+  <img src="https://raw.githubusercontent.com/instaerBuilds/.github/main/profile/banner.webp" width="100%" alt="instaerBuilds — Independent software studio" />
 </p>
 
 # instaerBuilds
