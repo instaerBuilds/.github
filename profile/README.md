@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.webp" width="100%" alt="instaerBuilds — Independent software studio" />
+</p>
+
 # instaerBuilds
 
 An independent studio building useful software and digital products.
